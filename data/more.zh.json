@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "updated": "2026-10-16",
-    "totalEntities": 92,
-    "totalParagraphs": 150,
+    "updated": "2026-11-30",
+    "totalEntities": 94,
+    "totalParagraphs": 152,
     "description": "NASA Eyes 太阳系中文汉化 - 天体详情面板展开长文 (More) 翻译词库"
   },
   "entries": {
@@ -1064,6 +1064,24 @@
         {
           "en": "The probe was about 9 feet wide (2.7 meters) and weighed roughly 700 pounds (318 kilograms). It was built like a shellfish: a hard shell protected its delicate interior from high temperatures during the a two hour and 27 minute descent through the atmosphere of Saturn's giant moon Titan. Huygens landed on Titan on January 14, 2005.",
           "zh": "该探测器直径约 9 英尺（2.7 米），重约 700 磅（318 千克）。它的构造类似贝类：坚硬的外壳保护其脆弱的内部免受高温侵袭，历时两小时 27 分钟穿越土星巨大卫星土卫六的大气层完成下降。惠更斯号于 2005 年 1 月 14 日在土卫六上着陆。"
+        }
+      ]
+    },
+    "sc_neo_surveyor": {
+      "en": "As it scans the solar system, NEO Surveyor's sensitive infrared detectors will track the most elusive near-Earth objects. Dark asteroids and comets don't reflect much visible light, for example, but they will glow in the infrared spectrum as they’re heated by sunlight. In addition, NEO Surveyor will be able to find asteroids that approach Earth from the direction of the Sun, as well as ones both leading and trailing our planet's orbit, where they are typically obscured by the glare of sunlight. All of these are threats that larger ground-based observatories could miss.",
+      "paragraphs": [
+        {
+          "en": "As it scans the solar system, NEO Surveyor's sensitive infrared detectors will track the most elusive near-Earth objects. Dark asteroids and comets don't reflect much visible light, for example, but they will glow in the infrared spectrum as they’re heated by sunlight. In addition, NEO Surveyor will be able to find asteroids that approach Earth from the direction of the Sun, as well as ones both leading and trailing our planet's orbit, where they are typically obscured by the glare of sunlight. All of these are threats that larger ground-based observatories could miss.",
+          "zh": "在扫描太阳系的过程中，NEO Surveyor 灵敏的红外探测器将追踪那些最难以捉摸的近地天体。例如，暗色小行星和彗星反射的可见光极少，但在受到太阳光加热后会在红外波段发出光芒。此外，NEO Surveyor 还能发现从太阳方向逼近地球的小行星，以及在地球轨道前方和后方运行的小行星——这些目标通常会因太阳强光的干扰而难以观测，也是大型地面天文台可能会遗漏的潜在威胁。"
+        }
+      ]
+    },
+    "sc_imap": {
+      "en": "As a modern-day celestial cartographer, IMAP will also explore and chart the vast range of particles in interplanetary space, helping to investigate two of the most important overarching issues in heliophysics — the energization of charged particles from the Sun, and the interaction of the solar wind at its boundary with interstellar space. Additionally, IMAP will support real-time observations of the solar wind and energetic particles, which can produce hazardous conditions in the space environment near Earth. ",
+      "paragraphs": [
+        {
+          "en": "As a modern-day celestial cartographer, IMAP will also explore and chart the vast range of particles in interplanetary space, helping to investigate two of the most important overarching issues in heliophysics — the energization of charged particles from the Sun, and the interaction of the solar wind at its boundary with interstellar space. Additionally, IMAP will support real-time observations of the solar wind and energetic particles, which can produce hazardous conditions in the space environment near Earth.",
+          "zh": "作为现代天体测绘者，IMAP 还将探索并绘制行星际空间中种类繁多的粒子分布，助力研究太阳物理学的两大核心前沿问题——太阳带电粒子的加速机制，以及太阳风在其边界与星际空间的相互作用。此外，IMAP 还将支持对太阳风和高能粒子的实时观测，这些现象可能会在近地空间环境中引发危险的空间天气状况。"
         }
       ]
     }

@@ -2,7 +2,7 @@
   "meta": {
     "translatedFrom": "NASA/JPL Eyes on the Solar System 官方 descriptions/<id>.json 的 description.blurb 字段",
     "policy": "只译文字；数字、日期、距离、单位、<a> 标记一律保持原样。",
-    "collectedAt": "2026-10-11",
+    "collectedAt": "2026-11-30",
     "srcPrefix": "https://eyes.nasa.gov/apps/solar-system/descriptions/"
   },
   "missions": [
@@ -99,7 +99,7 @@
       "zh": "南希·格雷斯·罗曼空间望远镜",
       "en": "Nancy Grace Roman Space Telescope",
       "src": "https://eyes.nasa.gov/apps/solar-system/descriptions/sc_roman_space_telescope.json",
-      "enBlurb": "Named after NASA’s first chief astronomer, the ‘mother of the Hubble Space Telescope,’ the Nancy Grace Roman Space Telescope has a field of view at least 100 times larger than Hubble's, potentially measuring light from a billion galaxies in its lifetime. The mission launched on August 30, 2026.",
+      "enBlurb": "Named after NASA’s first chief astronomer, the \"mother of the Hubble Space Telescope,\" the Nancy Grace Roman Space Telescope has a field of view at least 100 times larger than Hubble's, potentially measuring light from a billion galaxies in its lifetime. The mission launched on August 30, 2026.",
       "zhBlurb": "该望远镜以 NASA 首任首席天文学家、\"哈勃空间望远镜之母\"的名字命名。南希·格雷斯·罗曼空间望远镜的视场至少是哈勃的 100 倍，在其寿命期内有望测量来自 10 亿个星系的光。这项任务于 2026 年 8 月 30 日发射。"
     },
     {
@@ -381,6 +381,22 @@
       "src": "https://eyes.nasa.gov/apps/solar-system/descriptions/sc_huygens.json",
       "enBlurb": "The European Space Agency's Huygens Probe was a unique, advanced spacecraft and a crucial part of the overall Cassini mission to explore Saturn.",
       "zhBlurb": "欧洲空间局的惠更斯探测器是一艘独特而先进的航天器，也是卡西尼号土星探测任务整体的关键组成部分。"
+    },
+    {
+      "id": "sc_neo_surveyor",
+      "zh": "近地天体监视任务 NEO Surveyor",
+      "en": "NEO Surveyor",
+      "src": "https://eyes.nasa.gov/apps/solar-system/descriptions/sc_neo_surveyor.json",
+      "enBlurb": "Near-Earth Object (NEO) Surveyor is the first space telescope specifically designed to detect asteroids and comets that may be potential hazards to Earth.",
+      "zhBlurb": "近地天体监视任务（NEO Surveyor）是首台专门设计用于探测可能对地球构成潜在威胁的小行星与彗星的空间望远镜。"
+    },
+    {
+      "id": "sc_imap",
+      "zh": "星际测绘与加速探测器 IMAP",
+      "en": "IMAP",
+      "src": "https://eyes.nasa.gov/apps/solar-system/descriptions/sc_imap.json",
+      "enBlurb": "The Interstellar Mapping and Acceleration Probe, or IMAP, will explore and map the very boundaries of our heliosphere — a huge bubble created by the Sun's wind that encapsulates our entire solar system — and study how the heliosphere interacts with the local galactic neighborhood beyond.",
+      "zhBlurb": "星际测绘与加速探测器（IMAP）将探索并绘制日球层的最外层边界——日球层是由太阳风吹出的巨大气泡，包裹着整个太阳系——并研究日球层如何与外部的局域星际邻域相互作用。"
     }
   ]
 }

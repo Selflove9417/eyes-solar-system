@@ -54,7 +54,7 @@ for (const m of missions.missions) checkEntry('missions.zh.json', m, 'enBlurb', 
 
 // 3. No untranslated English words left in Chinese fields.
 //    Allowed: URLs, HTML tags, ##placeholders##, unit symbols, proper-code tokens.
-const ALLOW = /^(JWST|SLS|ISS|TESS|MAVEN|DART|NASA|ESA|AU|LWS|LRO|SDO|MRO|OSIRIS|OSIRIS-REx|OSIRIS-APEX|APEX|REx|InSight|X|EDT|PM|AM|C|P|I|Hartley|Tempel|Wild|Borrelly|ATLAS|Apophis|Churyumov|Gerasimenko|SIRTF|Jupiter|Saturn|Mars|Earth|Moon|Pluto|Venus|Mercury|Ceres|Vesta|Psyche|Bennu|Lucy|Europa|Ganymede|Callisto|Io|Triton|Charon|Enceladus|Titan|Dysnomia|Huygens|Galileo|Cassini|Juno|Hubble|Kepler|Chandra|Ulysses|Rosetta|Stardust|Dawn|Magellan|Messenger|Odyssey|Perseverance|Curiosity|Phoenix|Voyager|Pioneer|Horizons|Clipper|Parker|Roman|Artemis|Explorer|Double|Asteroid|Redirection|Test|Ebb|Flow|ExoMars|TGO|Roscosmos|Hayabusa2|Arrokoth|Didymos|Comet|Halley|SOHO|GRAIL)$/;
+const ALLOW = /^(JWST|SLS|ISS|TESS|MAVEN|DART|NASA|ESA|AU|LWS|LRO|SDO|MRO|OSIRIS|OSIRIS-REx|OSIRIS-APEX|APEX|REx|InSight|X|EDT|PM|AM|C|P|I|Hartley|Tempel|Wild|Borrelly|ATLAS|Apophis|Churyumov|Gerasimenko|SIRTF|Jupiter|Saturn|Mars|Earth|Moon|Pluto|Venus|Mercury|Ceres|Vesta|Psyche|Bennu|Lucy|Europa|Ganymede|Callisto|Io|Triton|Charon|Enceladus|Titan|Dysnomia|Huygens|Galileo|Cassini|Juno|Hubble|Kepler|Chandra|Ulysses|Rosetta|Stardust|Dawn|Magellan|Messenger|Odyssey|Perseverance|Curiosity|Phoenix|Voyager|Pioneer|Horizons|Clipper|Parker|Roman|Artemis|Explorer|Double|Asteroid|Redirection|Test|Ebb|Flow|ExoMars|TGO|Roscosmos|Hayabusa2|Arrokoth|Didymos|Comet|Halley|SOHO|GRAIL|NEO|Surveyor|IMAP)$/;
 for (const [file, list, zhKeys] of [
   ['bodies.zh.json', bodies.bodies, ['zhl', 'zh']],
   ['missions.zh.json', missions.missions, ['zhBlurb', 'zh']],

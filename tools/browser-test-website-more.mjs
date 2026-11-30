@@ -173,7 +173,7 @@ function check(cond, msg) {
 
 try {
   // =========================================================================
-  // SECTION 1: missions.html Normal Operation & All 47 Entities Live DOM Test
+  // SECTION 1: missions.html Normal Operation & All 49 Entities Live DOM Test
   // =========================================================================
   console.log('\n--- 1. Testing missions.html in Real Browser (Desktop 1440px) ---');
   await send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
@@ -181,10 +181,10 @@ try {
   await sleep(1500);
 
   const initialCount = await evalCode(`document.querySelectorAll('.entry-card').length`);
-  check(initialCount === 47, `Initial missions card count is 47 (got ${initialCount})`);
+  check(initialCount === 49, `Initial missions card count is 49 (got ${initialCount})`);
 
   const summaryCount = await evalCode(`document.querySelectorAll('.entry-more-summary').length`);
-  check(summaryCount === 47, `All 47 missions have .entry-more-summary buttons (got ${summaryCount})`);
+  check(summaryCount === 49, `All 49 missions have .entry-more-summary buttons (got ${summaryCount})`);
 
   // Touch target min-height >= 44
   const minTargetPass = await evalCode(`(() => {
@@ -193,8 +193,8 @@ try {
   })()`);
   check(minTargetPass, `All .entry-more-summary touch target heights >= 44px`);
 
-  // Task 4: Complete Live DOM Consistency for ALL 47 Mission Entities
-  console.log('\n--- Task 4: Verifying all 47 Missions Live DOM Consistency ---');
+  // Task 4: Complete Live DOM Consistency for ALL 49 Mission Entities
+  console.log('\n--- Task 4: Verifying all 49 Missions Live DOM Consistency ---');
   const missionDomCheck = await evalCode(`(() => {
     const expected = ${JSON.stringify(expectedMissionMore)};
     const results = [];
@@ -239,11 +239,11 @@ try {
   })()`);
 
   const passedMissions = missionDomCheck.filter((r) => r.ok).length;
-  check(missionDomCheck.length === 47 && passedMissions === 47,
-    `All 47 missions in live DOM have exact ID, <details>, default collapsed, and exact textContent (${passedMissions}/47)`);
+  check(missionDomCheck.length === 49 && passedMissions === 49,
+    `All 49 missions in live DOM have exact ID, <details>, default collapsed, and exact textContent (${passedMissions}/49)`);
 
   let totalMissionDomParas = missionDomCheck.filter((r) => r.ok).reduce((s, r) => s + r.paraCount, 0);
-  check(totalMissionDomParas === 70, `All 47 missions live DOM paragraph sum is exactly 70 (got ${totalMissionDomParas})`);
+  check(totalMissionDomParas === 72, `All 49 missions live DOM paragraph sum is exactly 72 (got ${totalMissionDomParas})`);
 
   // Interactive toggle check on Parker Solar Probe
   const pspTest = await evalCode(`(async () => {
@@ -337,8 +337,8 @@ try {
     return { total: cards.length, validExplore, validSource };
   })()`);
 
-  check(missionActionLinksTest.validExplore === 47, `All 47 missions have valid 3D Explore links (got ${missionActionLinksTest.validExplore})`);
-  check(missionActionLinksTest.validSource === 47, `All 47 missions have valid NASA Source links (got ${missionActionLinksTest.validSource})`);
+  check(missionActionLinksTest.validExplore === 49, `All 49 missions have valid 3D Explore links (got ${missionActionLinksTest.validExplore})`);
+  check(missionActionLinksTest.validSource === 49, `All 49 missions have valid NASA Source links (got ${missionActionLinksTest.validSource})`);
 
   // Viewport Responsiveness on missions.html
   console.log('\n--- Testing Viewport Responsiveness on missions.html ---');
@@ -419,8 +419,8 @@ try {
 
   let totalBodyDomParas = bodiesDomCheck.filter((r) => r.ok).reduce((s, r) => s + r.paraCount, 0);
   check(totalBodyDomParas === 80, `All 45 bodies live DOM paragraph sum is exactly 80 (got ${totalBodyDomParas})`);
-  check(totalMissionDomParas + totalBodyDomParas === 150,
-    `Sum of live DOM paragraphs across all 92 entities is exactly 150 (${totalMissionDomParas} + ${totalBodyDomParas})`);
+  check(totalMissionDomParas + totalBodyDomParas === 152,
+    `Sum of live DOM paragraphs across all 94 entities is exactly 152 (${totalMissionDomParas} + ${totalBodyDomParas})`);
 
   // Verify missing More entries: milky_way and 90377_sedna
   const missingMoreCheck = await evalCode(`(() => {
@@ -590,10 +590,10 @@ try {
 
   check(missionDegradation.hasNotice && missionDegradation.noticeText.includes('详细介绍暂时无法加载，请刷新页面重试。'),
     `missions.html displays fallback notice: '${missionDegradation.noticeText}'`);
-  check(missionDegradation.cardCount === 47, `missions.html preserves all 47 cards on failure`);
+  check(missionDegradation.cardCount === 49, `missions.html preserves all 49 cards on failure`);
   check(missionDegradation.detailsCount === 0 && missionDegradation.summaryCount === 0,
     `missions.html renders 0 details and 0 summary buttons on failure (no empty buttons)`);
-  check(missionDegradation.validDesc === 47 && missionDegradation.validActions === 47,
+  check(missionDegradation.validDesc === 49 && missionDegradation.validActions === 49,
     `missions.html preserves original blurbs and 3D action links on failure`);
   await screenshot(path.join(shotsDir, 'missions-fallback-degradation.png'));
 

@@ -130,13 +130,14 @@ for (const [slug, entry] of Object.entries(moreZh.entries || {})) {
   }
 }
 
+const totalMoreEntities = Object.keys(moreZh.entries || {}).length;
 console.log('==================================================');
 console.log('📋 NASA Eyes More 长文词库自动化校验 (check-more)');
 console.log('==================================================');
-console.log(`- 总实体数: ${Object.keys(moreZh.entries || {}).length} / 92`);
+console.log(`- 总实体数: ${totalMoreEntities} / 94`);
 console.log(`- en 与源文件逐字不一致数: ${mismatchEnCount}`);
-console.log(`- 已翻译实体: ${translatedCount} / 92`);
-console.log(`- 未翻译实体: ${untranslatedCount} / 92`);
+console.log(`- 已翻译实体: ${translatedCount} / 94`);
+console.log(`- 未翻译实体: ${untranslatedCount} / 94`);
 console.log(`- 校验已翻译段落数: ${totalParagraphsChecked}`);
 
 if (warnings.length > 0) {

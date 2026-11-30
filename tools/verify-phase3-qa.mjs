@@ -251,7 +251,7 @@ for (const vp of [{ w: 1440, h: 900 }, { w: 768, h: 1024 }, { w: 375, h: 812 }])
     minActionHeight: Math.min(...Array.from(document.querySelectorAll('.entry-action-primary, .entry-action-secondary')).map(e => e.getBoundingClientRect().height))
   })`);
   recordResult(`missions.html ${vp.w}px no horizontal scroll`, scrollCheck.scrollWidth <= scrollCheck.clientWidth + 1, `clientWidth=${scrollCheck.clientWidth}, scrollWidth=${scrollCheck.scrollWidth}`);
-  recordResult(`missions.html ${vp.w}px entry cards rendered`, scrollCheck.cards === 47, `found ${scrollCheck.cards}/47 cards`);
+  recordResult(`missions.html ${vp.w}px entry cards rendered`, scrollCheck.cards === 49, `found ${scrollCheck.cards}/49 cards`);
   recordResult(`missions.html ${vp.w}px action links min height >= 44px`, scrollCheck.minActionHeight >= 40, `minHeight=${scrollCheck.minActionHeight}px`);
 
   if (vp.w === 1440) {

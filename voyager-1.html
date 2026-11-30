@@ -22,7 +22,7 @@
 <meta name="twitter:image:alt" content="卡西尼号土星任务艺术概念图 - 深空之眸">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="alternate icon" href="favicon.ico">
-<link rel="stylesheet" href="assets/css/main.css?v=20261016p6final">
+<link rel="stylesheet" href="assets/css/main.css?v=20261130">
 </head>
 <body class="feature-page" style="--page-tint: #2dd4bf;">
 <main class="wrap">
@@ -45,7 +45,7 @@
   <p class="src" id="asof"></p>
 
   <div style="border-top:1px solid var(--line-subtle);padding-top:12px;margin:12px 0 24px;font-size:13px;color:var(--fg-muted);line-height:1.6">
-    <strong style="color:var(--fg-dim)">数据透明度说明</strong>：上方距离与光时由 NASA JPL Horizons 离线基准星历点，结合探测器退行速度（约 16.9 km/s）在客户端进行<strong>科学线性外推计算</strong>得出。该数值为高精度理论外推估算值，与深空网络（DSN）实测射电信号可能存在微小秒级差异。
+    <strong style="color:var(--fg-dim)">数据透明度说明</strong>：上方地心距离与单程光时由 NASA JPL Horizons 地球质心基准星历点（Q20 <code>delta</code>），结合当下地心相对退行速率（<code>deldot</code>）在客户端进行<strong>科学线性外推计算</strong>得出；远离太阳的速度取自日心速度口径（Q19 <code>rdot</code>，约 16.9 km/s）。该数值为高精度理论外推估算值，与深空网络（DSN）实测射电信号可能存在微小秒级差异。
   </div>
 
   <h2>此刻它在太阳系中的实时位置与姿态</h2>
@@ -118,7 +118,7 @@
 </main>
 
 <script type="module">
-import { renderChrome, embedUrl, el, initStageLoader } from './assets/js/site.js?v=20261016p6final';
+import { renderChrome, embedUrl, el, initStageLoader } from './assets/js/site.js?v=20261130';
 renderChrome('voyager-1.html');
 
 const frame = document.getElementById('eyes');
@@ -148,7 +148,7 @@ try {
   document.getElementById('stats').replaceChildren(
     el('div', { class: 'stat-col' },
       el('div', { class: 'stat-num' }, (curRangeKm / 1e8).toFixed(2), el('span', { class: 'stat-unit' }, '亿公里')),
-      el('div', { class: 'stat-desc' }, '此刻离地球实际直线距离（动态实时解算）')),
+      el('div', { class: 'stat-desc' }, '此刻离地球实际直线距离（地心，动态外推）')),
     el('div', { class: 'stat-col' },
       el('div', { class: 'stat-num' }, curLightTimeText),
       el('div', { class: 'stat-desc' }, '一条指令光速发过去需要（单程光时）')),
@@ -160,8 +160,9 @@ try {
       el('div', { class: 'stat-desc' }, `远离太阳的速度（每年远行约 ${dv.rangeAuPerYear.toFixed(2)} AU）`)),
   );
 
+  const helioRef = typeof raw.helioRangeAU === 'number' ? ` · 日心参考距离：约 ${raw.helioRangeAU.toFixed(2)} AU` : '';
   document.getElementById('asof').textContent =
-    `观测基准时刻：${meta.asOf.replace('T', ' ').replace('Z', ' UTC')}（已基于 ${raw.rangeRateKmS.toFixed(2)} km/s 退行速度实时外推至此刻） · 观测基准点：地球质心 · 数据源：${meta.source}`;
+    `观测基准时刻：${meta.asOf.replace('T', ' ').replace('Z', ' UTC')}（已基于地心相对退行速率 ${raw.rangeRateKmS.toFixed(2)} km/s 实时外推至此刻） · 观测基准点：地球质心${helioRef} · 数据源：${meta.source}`;
 
   const AU_MIN = 8.317;
   const rows = [
@@ -177,9 +178,8 @@ try {
   ));
 
   document.getElementById('prov').innerHTML =
-    `实时距离与航向速度源自 JPL Horizons API 权威返回数据 ` +
-    `（<code>COMMAND=${meta.horizonsCommand}</code>，<code>CENTER=${meta.observer}</code>，` +
-    `目标校对：<code>${meta.horizonsTargetLine}</code>）。` +
+    `地心距离与单程光时源自 JPL Horizons API Q20（<code>delta / deldot</code>，<code>CENTER=${meta.observer}</code>），远离太阳的速度源自 Q19（<code>r / rdot</code>，日心）；` +
+    `（<code>COMMAND=${meta.horizonsCommand}</code>，目标校对：<code>${meta.horizonsTargetLine}</code>）。` +
     `公里数与信号光时由物理常数换算。基准数据抓取于 ${meta.retrievedAt}。`;
 } catch (err) {
   console.error('Voyager-1 ephemeris load failed:', err);

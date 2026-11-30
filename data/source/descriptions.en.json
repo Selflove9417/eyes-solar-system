@@ -1831,7 +1831,7 @@
  "sc_roman_space_telescope": {
   "title": "Nancy Grace Roman Space Telescope",
   "description": {
-   "blurb": "Named after NASA’s first chief astronomer, the ‘mother of the Hubble Space Telescope,’ the Nancy Grace Roman Space Telescope has a field of view at least 100 times larger than Hubble's, potentially measuring light from a billion galaxies in its lifetime. The mission launched on August 30, 2026.",
+   "blurb": "Named after NASA’s first chief astronomer, the \"mother of the Hubble Space Telescope,\" the Nancy Grace Roman Space Telescope has a field of view at least 100 times larger than Hubble's, potentially measuring light from a billion galaxies in its lifetime. The mission launched on August 30, 2026.",
    "more": "This observatory blocks starlight to directly see exoplanets and planet-forming disks, will complete a statistical census of planetary systems in our galaxy, and settle essential questions in the areas of dark energy, exoplanets, and infrared astrophysics. The observatory will orbit the Sun-Earth Lagrange point L2."
   },
   "dates": {
@@ -2285,6 +2285,42 @@
   "related": [
    "sc_cassini",
    "titan"
+  ]
+ },
+ "sc_neo_surveyor": {
+  "title": "NEO Surveyor",
+  "description": {
+   "blurb": "Near-Earth Object (NEO) Surveyor is the first space telescope specifically designed to detect asteroids and comets that may be potential hazards to Earth.",
+   "more": "As it scans the solar system, NEO Surveyor's sensitive infrared detectors will track the most elusive near-Earth objects. Dark asteroids and comets don't reflect much visible light, for example, but they will glow in the infrared spectrum as they’re heated by sunlight. In addition, NEO Surveyor will be able to find asteroids that approach Earth from the direction of the Sun, as well as ones both leading and trailing our planet's orbit, where they are typically obscured by the glare of sunlight. All of these are threats that larger ground-based observatories could miss."
+  },
+  "dates": {
+   "start": "2027-09-13T11:50:00",
+   "end": "",
+   "landing": ""
+  },
+  "related": [
+   "sun",
+   "earth",
+   "sc_osiris_rex",
+   "sc_dscovr"
+  ]
+ },
+ "sc_imap": {
+  "title": "IMAP",
+  "description": {
+   "blurb": "The Interstellar Mapping and Acceleration Probe, or IMAP, will explore and map the very boundaries of our heliosphere — a huge bubble created by the Sun's wind that encapsulates our entire solar system — and study how the heliosphere interacts with the local galactic neighborhood beyond.",
+   "more": "As a modern-day celestial cartographer, IMAP will also explore and chart the vast range of particles in interplanetary space, helping to investigate two of the most important overarching issues in heliophysics — the energization of charged particles from the Sun, and the interaction of the solar wind at its boundary with interstellar space. Additionally, IMAP will support real-time observations of the solar wind and energetic particles, which can produce hazardous conditions in the space environment near Earth. "
+  },
+  "dates": {
+   "start": "2025-09-24T11:30:00",
+   "end": ""
+  },
+  "related": [
+   "sc_voyager_1",
+   "sc_voyager_2",
+   "sc_ibex",
+   "sc_wind",
+   "sc_ace"
   ]
  }
 }

@@ -1,0 +1,36 @@
+name: Refresh Voyager 1 Live Ephemeris
+
+on:
+  schedule:
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-ephemeris:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch Live Ephemeris
+        run: node tools/fetch-ephemeris.mjs
+
+      - name: Commit Updated Ephemeris
+        run: |
+          if git diff --quiet data/live/; then
+            echo "No ephemeris changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/live/
+          git commit -m "chore(ephemeris): refresh Voyager 1 live ephemeris"
+          git push origin HEAD:main

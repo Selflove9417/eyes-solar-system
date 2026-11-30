@@ -51,12 +51,12 @@ for (const key of moreKeys) {
   }
 }
 
-assert(moreKeys.length === 92, `more.zh.json contains exactly 92 entities (found ${moreKeys.length})`);
-assert(totalMoreParagraphs === 150, `more.zh.json contains exactly 150 paragraphs (found ${totalMoreParagraphs})`);
+assert(moreKeys.length === 94, `more.zh.json contains exactly 94 entities (found ${moreKeys.length})`);
+assert(totalMoreParagraphs === 152, `more.zh.json contains exactly 152 paragraphs (found ${totalMoreParagraphs})`);
 
 // 2. Mission entities mapping
-console.log('\n2. Verifying Missions Mapping (47 items):');
-assert(missionsList.length === 47, `missions.zh.json has 47 missions (found ${missionsList.length})`);
+console.log('\n2. Verifying Missions Mapping (49 items):');
+assert(missionsList.length === 49, `missions.zh.json has 49 missions (found ${missionsList.length})`);
 
 let missionMatchCount = 0;
 let missionParaCount = 0;
@@ -74,7 +74,7 @@ for (const m of missionsList) {
     assert(false, `Mission ${m.id} missing in more.zh.json`);
   }
 }
-assert(missionMatchCount === 47, `All 47 missions map 100% to more.zh.json (found ${missionMatchCount})`);
+assert(missionMatchCount === 49, `All 49 missions map 100% to more.zh.json (found ${missionMatchCount})`);
 console.log(`  Total mission paragraphs: ${missionParaCount}`);
 
 // 3. Bodies entities mapping
@@ -103,7 +103,7 @@ assert(bodiesMatchCount === 45, `Exactly 45 bodies have More entries (found ${bo
 assert(bodiesWithoutMore.length === 2, `Exactly 2 bodies lack More entries (found ${bodiesWithoutMore.length})`);
 assert(bodiesWithoutMore.includes('milky_way'), `Missing list includes 'milky_way'`);
 assert(bodiesWithoutMore.includes('90377_sedna'), `Missing list includes '90377_sedna'`);
-assert(missionParaCount + bodiesParaCount === 150, `Sum of mission (${missionParaCount}) and bodies (${bodiesParaCount}) paragraphs is 150`);
+assert(missionParaCount + bodiesParaCount === 152, `Sum of mission (${missionParaCount}) and bodies (${bodiesParaCount}) paragraphs is 152`);
 
 // 4. Checking DOM rendering implementation in missions.html & bodies.html
 console.log('\n4. Checking Source Code and DOM Security:');
@@ -134,10 +134,10 @@ assert(mainCss.includes('.entry-more-p'), 'main.css defines .entry-more-p');
 assert(mainCss.includes('.more-fallback-notice'), 'main.css defines .more-fallback-notice');
 
 // Version query checks for cache busting (Task 2)
-assert(missionsHtml.includes('href="assets/css/main.css?v=20261018p17"'), 'missions.html loads main.css?v=20261018p17');
-assert(missionsHtml.includes("from './assets/js/site.js?v=20261018p17'"), 'missions.html imports site.js?v=20261018p17');
-assert(bodiesHtml.includes('href="assets/css/main.css?v=20261018p17"'), 'bodies.html loads main.css?v=20261018p17');
-assert(bodiesHtml.includes("from './assets/js/site.js?v=20261018p17'"), 'bodies.html imports site.js?v=20261018p17');
+assert(missionsHtml.includes('href="assets/css/main.css?v=20261130"'), 'missions.html loads main.css?v=20261130');
+assert(missionsHtml.includes("from './assets/js/site.js?v=20261130'"), 'missions.html imports site.js?v=20261130');
+assert(bodiesHtml.includes('href="assets/css/main.css?v=20261130"'), 'bodies.html loads main.css?v=20261130');
+assert(bodiesHtml.includes("from './assets/js/site.js?v=20261130'"), 'bodies.html imports site.js?v=20261130');
 
 // Fallback degradation checks (Task 3)
 assert(missionsHtml.includes('moreLoadFailed') && missionsHtml.includes('详细介绍暂时无法加载，请刷新页面重试。'), 'missions.html implements graceful degradation on More load failure');
@@ -200,7 +200,7 @@ for (const m of missionsList) {
   assert(c.paragraphs.length === moreEntries[m.id].paragraphs.length, `Mission ${m.id} paragraph count (${c.paragraphs.length}) matches data`);
   missionDetailsCount++;
 }
-assert(missionDetailsCount === 47, `All 47 mission cards have details`);
+assert(missionDetailsCount === 49, `All 49 mission cards have details`);
 
 // Test body cards
 let bodyDetailsCount = 0;

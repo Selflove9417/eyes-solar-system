@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="alternate icon" href="/favicon.ico">
-<link rel="stylesheet" href="/assets/css/main.css?v=20261016p6final" id="app-css">
+<link rel="stylesheet" href="/assets/css/main.css?v=20261130" id="app-css">
 <script>
 // 针对不同托管平台的基准路径自适应支持：
 // 1. Cloudflare Pages 主域名环境（根路径 /）：base 指向站点根，深层 404（如 /a/b/c）里的
@@ -18,7 +18,7 @@ const baseEl = document.createElement('base');
 baseEl.href = basePrefix;
 document.head.prepend(baseEl);
 const cssEl = document.getElementById('app-css');
-if (cssEl) cssEl.href = basePrefix + 'assets/css/main.css?v=20261016p6final';
+if (cssEl) cssEl.href = basePrefix + 'assets/css/main.css?v=20261130';
 </script>
 </head>
 <body>
@@ -34,7 +34,7 @@ if (cssEl) cssEl.href = basePrefix + 'assets/css/main.css?v=20261016p6final';
 </main>
 <script type="module">
 const prefix = location.pathname.startsWith('/eyes-solar-system') ? '/eyes-solar-system' : '';
-const { renderChrome } = await import(`${prefix}/assets/js/site.js?v=20261016p6final`);
+const { renderChrome } = await import(`${prefix}/assets/js/site.js?v=20261130`);
 renderChrome('404.html');
 </script>
 </body>
