@@ -1,14 +1,14 @@
 {
   "meta": {
-    "asOf": "2026-12-14T16:59:00Z",
-    "julianDateUT": "2461389.207638889",
+    "asOf": "2026-12-21T08:33:00Z",
+    "julianDateUT": "2461395.856250000",
     "source": "NASA/JPL Solar System Dynamics Horizons API",
     "sourceUrl": "https://ssd.jpl.nasa.gov/api/horizons.api",
     "horizonsCommand": "-31",
     "horizonsTargetLine": "Revised: Aug 19, 2022   Voyager 1 Spacecraft (interplanetary) / (Sun)     -31",
     "observer": "500@399 (Earth geocenter)",
     "quantities": "19,20 (heliocentric r/rdot; observer geocentric delta/deldot)",
-    "retrievedAt": "2026-12-14",
+    "retrievedAt": "2026-12-21",
     "provenance": "地心距离 delta / deldot (Q20) 与日心距离 r / rdot (Q19) 为 Horizons 原样返回值；km 与光时由对应 AU 乘以定义常数换算，见 derived。",
     "constants": {
       "auKm": 149597870.7,
@@ -17,24 +17,24 @@
     "refresh": "由 tools/fetch-ephemeris.mjs 生成；Horizons 不提供跨域头，静态站无法在浏览器里直接查询，只能在构建期或定时任务中抓取。"
   },
   "raw": {
-    "rangeAU": 173.437718023414,
-    "rangeRateKmS": 14.3494632,
-    "helioRangeAU": 172.6357254785,
-    "helioRangeRateKmS": 16.881511
+    "rangeAU": 173.487377601714,
+    "rangeRateKmS": 11.5285758,
+    "helioRangeAU": 172.7005458603,
+    "helioRangeRateKmS": 16.8814905
   },
   "derived": {
-    "rangeKm": 25945913315,
-    "rangeKmText": "约 259.46 亿公里",
-    "oneWayLightTimeS": 86546,
-    "oneWayLightTimeText": "24 小时 2 分 26 秒",
-    "roundTripLightTimeText": "48 小时 4 分 53 秒",
-    "earthRangeRateKmS": 14.35,
+    "rangeKm": 25953342283,
+    "rangeKmText": "约 259.53 亿公里",
+    "oneWayLightTimeS": 86571,
+    "oneWayLightTimeText": "24 小时 2 分 51 秒",
+    "roundTripLightTimeText": "48 小时 5 分 42 秒",
+    "earthRangeRateKmS": 11.53,
     "rangeAuPerYear": 3.561,
     "kmPerSecond": 16.88,
-    "helioRangeKm": 25825936938,
-    "helioRangeKmText": "约 258.26 亿公里",
-    "helioOneWayLightTimeS": 86146,
-    "helioOneWayLightTimeText": "23 小时 55 分 46 秒"
+    "helioRangeKm": 25835633929,
+    "helioRangeKmText": "约 258.36 亿公里",
+    "helioOneWayLightTimeS": 86178,
+    "helioOneWayLightTimeText": "23 小时 56 分 18 秒"
   },
   "context": {
     "launchDate": "1977-09-05",
